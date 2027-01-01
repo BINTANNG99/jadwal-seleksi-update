@@ -1,6 +1,6 @@
 {
- "kode": 41,
- "nama": "3.41",
- "catatan": "Petunjuk sambungan diperjelas, dan hapus percakapan kini ditanya dulu",
- "sha256": "07ce9092a35b8853a9eb504e02a367bcc30170817863bcf94587f048485c1b3c"
+ "kode": 50,
+ "nama": "3.50",
+ "catatan": "Riwayat chat di kiri dan Chat baru, tombol bereaksi saat disentuh, link Drive, posisi, lokasi, dan gaji bisa lebih dari satu, format tulisan seperti Word, tombol jadwal menjadi ikon",
+ "sha256": "14ce046a90c11974f4bd2cc0ba759959dfe9b2587d16065fd619973811f63e17"
 }
