@@ -1,6 +1,6 @@
 {
- "kode": 28,
- "nama": "3.28",
- "catatan": "Tampilan dashboard per tanggal, status lengkap, tombol Claude mengambang, huruf kecil, nama baru UPDATE ME!",
- "sha256": "11c7cbaa5ff65769ceb7f3c528cb54e57720fa8542e9c829bd2a7585142c2d7d"
+ "kode": 34,
+ "nama": "3.34",
+ "catatan": "Desain baru: tanggal dan jam di kiri, tombol penting lebih jelas, riwayat Selesai, Terlewat, Batal, Ditolak",
+ "sha256": "274fa8828507cf52219fa4e076b177b7292fd0eb65f8aa3bc2d76794068ffd8b"
 }
