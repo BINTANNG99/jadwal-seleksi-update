@@ -1,6 +1,6 @@
 {
- "kode": 39,
- "nama": "3.39",
- "catatan": "Menu baru, ruang chat Claude, Rules, Pengaturan, font Inter",
- "sha256": "2197084e52f9f91e9f5d5f1e60e4352000f316a64c60ba40520b855f0d74cf68"
+ "kode": 41,
+ "nama": "3.41",
+ "catatan": "Petunjuk sambungan diperjelas, dan hapus percakapan kini ditanya dulu",
+ "sha256": "07ce9092a35b8853a9eb504e02a367bcc30170817863bcf94587f048485c1b3c"
 }
