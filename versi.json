@@ -1,6 +1,6 @@
 {
- "kode": 50,
- "nama": "3.50",
- "catatan": "Riwayat chat di kiri dan Chat baru, tombol bereaksi saat disentuh, link Drive, posisi, lokasi, dan gaji bisa lebih dari satu, format tulisan seperti Word, tombol jadwal menjadi ikon",
- "sha256": "14ce046a90c11974f4bd2cc0ba759959dfe9b2587d16065fd619973811f63e17"
+ "kode": 54,
+ "nama": "3.54",
+ "catatan": "Ikon di kartu jadwal lebih kecil, angka di Beranda sekarang di kiri ikonnya",
+ "sha256": "8eb7aef43feaf176fc5f5dc523f6c6e2653d839350eff117734b89fef3f84aff"
 }
