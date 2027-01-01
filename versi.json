@@ -1,6 +1,7 @@
 {
- "kode": 78,
- "nama": "3.78",
- "catatan": "Tombol tambah lebih tinggi",
- "sha256": "f251970ef8a7e79f2430a6820e30719f33596b61d1aebffc4d440c9445f27785"
+ "kode": 80,
+ "nama": "3.80",
+ "catatan": "Notifikasi versi baru bisa diketuk untuk memasang",
+ "sha256": "24b171b8ce51ba4a333e8cea64c71bec729175c1fe8f0f4994722133653b85bb",
+ "simpanan": "639b7e67415186a4544a9289c76aec2c6a10f2da"
 }
