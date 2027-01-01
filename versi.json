@@ -1,6 +1,6 @@
 {
- "kode": 35,
- "nama": "3.35",
- "catatan": "Desain baru: tanggal dan jam di kiri, tombol satu tema, riwayat Selesai, Terlewat, Batal, Ditolak",
- "sha256": "afbb0d624b7151e1268ac5526090e8663e8e755b439bdcf174e7caf7cdc8fffe"
+ "kode": 39,
+ "nama": "3.39",
+ "catatan": "Menu baru, ruang chat Claude, Rules, Pengaturan, font Inter",
+ "sha256": "2197084e52f9f91e9f5d5f1e60e4352000f316a64c60ba40520b855f0d74cf68"
 }
