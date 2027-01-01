@@ -1,6 +1,6 @@
 {
- "kode": 34,
- "nama": "3.34",
- "catatan": "Desain baru: tanggal dan jam di kiri, tombol penting lebih jelas, riwayat Selesai, Terlewat, Batal, Ditolak",
- "sha256": "274fa8828507cf52219fa4e076b177b7292fd0eb65f8aa3bc2d76794068ffd8b"
+ "kode": 35,
+ "nama": "3.35",
+ "catatan": "Desain baru: tanggal dan jam di kiri, tombol satu tema, riwayat Selesai, Terlewat, Batal, Ditolak",
+ "sha256": "afbb0d624b7151e1268ac5526090e8663e8e755b439bdcf174e7caf7cdc8fffe"
 }
