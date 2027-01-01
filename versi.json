@@ -1,7 +1,7 @@
 {
- "kode": 87,
- "nama": "3.87",
- "catatan": "Claude di proyek tahu perubahan di aplikasi",
- "sha256": "256cc21b44a6aef34c4bd731da1181796adb087b6a2f60b19fade1ee6bb63e07",
- "simpanan": "61622e1631dd2de45b4c97cbcd0d3a12391c61e6"
+ "kode": 88,
+ "nama": "3.88",
+ "catatan": "Tombol WA selalu membuka WhatsApp biasa",
+ "sha256": "50b774c3710a4e0ff5c282d1a87c3ec575508cb373ed56b6088393324b855cce",
+ "simpanan": "f986bdb00b7b520cec0df21a95bfdfea5376a274"
 }
