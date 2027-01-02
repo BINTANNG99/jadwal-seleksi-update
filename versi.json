@@ -1,7 +1,7 @@
 {
- "kode": 90,
- "nama": "3.90",
- "catatan": "Tugas berat dari chat diteruskan ke room proyek dengan tombol buka Claude. Chat membaca catatan room proyek.",
- "sha256": "b3986855637c2ac56b4701e1df9af9a86df1f5ca0b7f148320ec948c220ec64c",
- "simpanan": "ce5ac83326040b0813927fce4b104a8ce9141033"
+ "kode": 93,
+ "nama": "3.93",
+ "catatan": "Status baru MENUNGGU BALASAN (sudah membalas, menunggu HRD) dan JADWAL BELUM PASTI (tidak dihitung Interview). Kotak beranda Menunggu hasil jadi Menunggu.",
+ "sha256": "e01402b3a6b86d7488128243ae572501e835f08afa8e9af57497065bd4d43c2f",
+ "simpanan": "36e4b81aa825a732d43011a7e186ccc546be9047"
 }
